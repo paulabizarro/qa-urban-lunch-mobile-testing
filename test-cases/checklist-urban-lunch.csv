@@ -1,0 +1,48 @@
+Checklist e resultados de teste do aplicativo móvel Urban Lunch
+
+#,Descrição,Status,Link do relatório de bug
+1. Seleção do Ponto de Coleta 
+1,O mapa mostra os pontos de coleta.,APROVADO
+2,O mapa mostra a ordem dos pontos de coleta.,REPROVADO,https://paulabizarro.atlassian.net/browse/PBQA33S5-1
+3,Nenhum dos pontos de coleta é selecionado por padrão.,APROVADO
+4,"Ao tocar em um ponto de coleta, ele é destacado e considerado selecionado.",APROVADO
+5,Tocar repetidamente em um ponto de coleta cancela a seleção.,APROVADO
+6,Tocar em um ponto de coleta quando outro já foi selecionado atualiza a escolha para o novo ponto de coleta.,APROVADO
+7,A lista suspensa contém uma relação de restaurantes nos quais o cliente pode retirar seu almoço.,APROVADO
+8,"Ao selecionar um item da lista, ele é marcado no mapa e considerado escolhido. Ao selecionar um item da lista, ele é marcado no mapa e considerado escolhido.",APROVADO
+ 2. Escolha dos Pratos 
+9,Os pratos são exibidos em formato de lista.,APROVADO
+10,"Cada item na lista contém o nome do prato, os botões de -/+ e uma seta.",APROVADO
+11," Tocar em qualquer área da lista, exceto em +, leva à tela
+de informações sobre o prato.",APROVADO
+12,"Ao clicar em +, o prato é adicionado à lista de pedidos
+do restaurante mais próximo ao ponto de coleta.",APROVADO
+13,"O botão ""Avançar"" no rodapé. Ele fica inativo se não houver pratos na lista de pedidos.",APROVADO
+14,"À esquerda do nome do prato, há uma seta de retorno.",APROVADO
+15," Ao pressionar a seta à esquerda do nome do prato, leva o usuário de volta à lista de pratos. ",APROVADO
+16,"Ao tocar no nome do restaurante (que aparece abaixo dos ingredientes), a quantidade do item é incrementada em uma unidade.",APROVADO
+3. Confirmação do Pedido 
+17,"Se a lista for muito longa, é possível rolar a tela.",APROVADO
+18,O valor total inclui o preço de todos os pratos preparados e a entrega.,REPROVADO,https://paulabizarro.atlassian.net/browse/PBQA33S5-2
+19,"Há o botão ""Pedir"" no rodapé.",APROVADO
+20,"Tocar no botão ""Pedir"" leva o usuário à tela
+de acompanhamento do pedido.",APROVADO
+21,"Na tela de detalhes do prato, verificar se o layout e o nome do restaurante são exibidos corretamente sem sobrepor o preço do item. ",REPROVADO,https://paulabizarro.atlassian.net/browse/PBQA33S5-3
+4. Acompanhamento do pedido
+22,O mapa mostra o ponto de coleta onde é possível retirar o pedido.,APROVADO
+23,"O mapa mostra os restaurantes onde
+os pratos são preparados.",APROVADO
+24,O mapa mostra  as rotas dos restaurantes ao ponto de coleta.,APROVADO
+25,A tela de acompanhamento mostra o custo de todos os pratos pedidos no restaurante.,APROVADO
+26,A tela de acompanhamento mostra o tempo restante para o preparo e a entrega no ponto de coleta.,REPROVADO,https://paulabizarro.atlassian.net/browse/PBQA33S5-4
+27,"Se houver muitos itens na lista e eles não couberem no espaço, é possível rolar a tela.",APROVADO
+5.  Pedido entregue
+28,A mudança para a tela de pedido entregue ocorre automaticamente quando o temporizador expira.,APROVADO
+29,O mapa mostra a localização do ponto de coleta desejado.,REPROVADO,https://paulabizarro.atlassian.net/browse/PBQA33S5-5
+30,"Na tela de pedido entregue, verificar se o texto do botão de confirmação está traduzido corretamente para o português (""Recebi o pedido"").",REPROVADO,https://paulabizarro.atlassian.net/browse/PBQA33S5-6
+31,"Depois de clicar no botão, o pedido é considerado concluído.",APROVADO
+32," O usuário vê uma barra de
+feedback e é levado de volta ao início. Dali, é possível selecionar o ponto de coleta para um novo pedido.",APROVADO
+ 6. Notificações de erro
+,Uma mensagem de erro é exibida se o acesso de geolocalização não for concedido ao aplicativo ,APROVADO
+,Uma mensagem de erro é exibida ao tentar realizar um pedido sem adicionar nenhum prato,APROVADO
